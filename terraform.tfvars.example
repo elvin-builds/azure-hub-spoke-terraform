@@ -1,0 +1,7 @@
+location    = "West Europe"
+project     = "hubspoke"
+environment = "lab"
+
+# Keep these false unless you are actively capturing a demo.
+enable_bastion  = false
+enable_firewall = false
